@@ -1,0 +1,13 @@
+memory-vault/
+├── .env.local
+├── package.json
+├── tailwind.config.ts
+├── postcss.config.js
+├── lib/
+│   └── firebase.ts
+├── components/
+│   └── MemoryVault.tsx
+└── app/
+    ├── layout.tsx
+    ├── page.tsx
+    └── globals.css
